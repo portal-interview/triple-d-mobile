@@ -1,0 +1,11 @@
+node_modules
+.expo
+dist
+.env
+ios/Pods
+android/.gradle
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision

@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Triple D Mobile",
+    "slug": "triple-d-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "flavortown",
+    "platforms": ["ios", "android"]
+  }
+}

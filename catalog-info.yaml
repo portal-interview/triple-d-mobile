@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: triple-d-mobile
+  description: Mobile app for Flavortown customers — Flavortown in your pocket
+  annotations:
+    github.com/project-slug: portal-interview/triple-d-mobile
+    backstage.io/techdocs-ref: dir:.
+  links:
+    - url: https://github.com/portal-interview/triple-d-mobile
+      title: GitHub
+spec:
+  type: website
+  lifecycle: production
+  owner: group:portal-interview/team-triple-d
+  system: ordering-system
+  consumesApis:
+    - hot-sauce-gateway-api
