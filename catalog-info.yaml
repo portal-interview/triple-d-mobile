@@ -12,7 +12,7 @@ metadata:
 spec:
   type: website
   lifecycle: production
-  owner: group:portal-interview/team-triple-d
+  owner: group:default/team-triple-d
   system: ordering-system
   consumesApis:
     - hot-sauce-gateway-api
